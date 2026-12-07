@@ -193,7 +193,6 @@ elif halaman == "Konfirmasi":
 
     st.header("Konfirmasi & Rekap Pendaftaran")
 
-    # pesan sukses dari konfirmasi sebelumnya (supaya tidak hilang saat rerun)
     if "pesan" in st.session_state:
         st.success(st.session_state.pop("pesan"))
 
@@ -204,7 +203,6 @@ elif halaman == "Konfirmasi":
     else:
         df = pd.read_csv(FILE, dtype=str).fillna("")
 
-        # ---------- REKAP ----------
         st.subheader("Rekap Data")
 
         c1, c2, c3, c4, c5 = st.columns(5)
@@ -224,7 +222,6 @@ elif halaman == "Konfirmasi":
         if pilih_poli != "Semua":
             tampil = tampil[tampil["Poli"] == pilih_poli]
 
-        # sembunyikan sebagian NIK di tabel
         tampil_aman = tampil.copy()
         tampil_aman["NIK"] = tampil_aman["NIK"].str[:4] + "********" + tampil_aman["NIK"].str[-4:]
 
@@ -239,7 +236,6 @@ elif halaman == "Konfirmasi":
 
         st.markdown("---")
 
-        # ---------- KONFIRMASI ----------
         st.subheader("Konfirmasi Pasien")
 
         if tampil.empty:
