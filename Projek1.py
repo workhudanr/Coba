@@ -187,7 +187,6 @@ elif halaman == "Nomor":
                 f" **Hari:** {item['Hari']} | **Jam:** {item['Jam']}"
         ) 
 elif halaman == "Konfirmasi":
-    st.success("Rekap")
     st.info("terima kasih telah memakai jasa kami")
     FILE = "data_pendaftaran.csv"
     STATUS = ["Menunggu", "Dipanggil", "Selesai", "Dibatalkan"]
