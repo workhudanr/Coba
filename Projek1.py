@@ -173,8 +173,9 @@ if halaman == "Beranda":
 
 
 elif halaman == "Poli":
+    st.title("🏥 Pendaftaran Pasien")
     st.image(
-        "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d",
+        "rs zkrh.jpeg",
         caption="Rumah Sakit ZKRH Medika",
         use_container_width=True,
     )
