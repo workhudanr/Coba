@@ -175,7 +175,7 @@ if halaman == "Beranda":
 elif halaman == "Poli":
     st.title("🏥 Pendaftaran Pasien")
     st.image(
-        "rs zkrh.jpeg",
+        "https://aviat.id/wp-content/uploads/2024/08/asian-chinese-female-customer-standing-and-looking-on-receptionist.jpg",
         caption="Rumah Sakit ZKRH Medika",
         use_container_width=True,
     )
